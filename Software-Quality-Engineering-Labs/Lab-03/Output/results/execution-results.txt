@@ -1,0 +1,56 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 03 — INTERACTING WITH FORM ELEMENTS
+CONSOLIDATED RESULTS
+
+==================================================
+EXAMPLE 1 — TEXT INPUT, CLEAR, AND SUBMIT
+==================================================
+
+Results page title: https://www.google.com/search?q=Software+Quality+Engineering&sca_esv=bc3bed37f7c36371&sxsrf=AKL5yDhP-MBqyW2hF770zmEs2_-IivM0vQ%3A1797157829840&source=hp&ei=xXMea-vrMdmckdUPrIqEaA&iflsig=AHSINFcAAAAAax6B1XSf4EM-xHJ81xzd4Z5DrFk2P7Q1&uact=5&oq=Software+Quality+Engineering&gs_lp=Egdnd3Mtd2l6IhxTb2Z0d2FyZSBRdWFsaXR5IEVuZ2luZWVyaW5nMgUQABiABDIFEAAYgAQyBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yBhAAGBYYHjIGEAAYFhgeSIkLUABY6ApwAHgAkAECmAHAAqABwAmqAQUyLTEuM7ABALgBA8gBAPgBAZgCAqAC3wSYAwDiAwQYACBd4gMEGAAgXuIDBBgAIF_iAwQYACBg4gMEGAAgYeIDBBgAIGKSBwUyLTEuMaAHnRuyBwUyLTEuMbgH3wTCBwUyLTEuMcgHE4AIAQ&sclient=gws-wiz&sei=yHMea5aDN93NkdUPgMOruQc
+
+==================================================
+EXAMPLE 2 — CHECKBOXES AND RADIO BUTTONS
+==================================================
+
+First checkbox initial state: False
+First checkbox after click: True
+Yes radio selected: True
+
+==================================================
+EXERCISE 3 — REGISTRATION FORM BASICS
+==================================================
+
+First name: Shehneel
+Last name: Ahmed
+Email: shehneel.ahmed@example.com
+Mobile: 0300123456
+Male selected: True
+
+==================================================
+EXERCISE 4 — CHECKBOX STATE VERIFICATION
+==================================================
+
+Initial checkbox state: False
+After first click: True
+After second click: False
+Returned to original state: True
+
+==================================================
+EXERCISE 5 — RADIO BUTTON SELECTION
+==================================================
+
+Yes radio selected: False
+Impressive radio selected: True
+Only one option is selected: True
+
+==================================================
+EXERCISE 6 — DROPDOWN SELECTION
+==================================================
+
+Selected by visible text: Option 1
+Selected by index: Option 2
+Selected by value: Option 1
+
+==================================================
+END OF LAB 03 RESULTS
+==================================================

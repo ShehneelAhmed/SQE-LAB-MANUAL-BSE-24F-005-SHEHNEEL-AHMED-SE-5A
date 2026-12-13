@@ -1,0 +1,62 @@
+SOFTWARE QUALITY ENGINEERING (SQE)
+LAB 02 — LOCATING WEB ELEMENTS
+CONSOLIDATED SAMPLE OUTPUTS
+
+
+
+============================================================
+EXAMPLE 1 — LOCATING BY ID, NAME, CLASS, TAG, AND CSS
+============================================================
+
+Found by ID: 
+Total links on page: 610
+Button found: Submit
+
+============================================================
+EXAMPLE 2 — XPATH EXPRESSIONS
+============================================================
+
+Found by XPath attribute: username
+Found by XPath parent-child: username
+
+============================================================
+EXERCISE 3 — COUNT LINKS ON WIKIPEDIA
+============================================================
+
+Total links on Wikipedia: 386
+
+============================================================
+EXERCISE 4 — LOCATE A USERNAME FIELD
+============================================================
+
+Username field found using ID locator.
+Username field found using NAME locator.
+Username field found using CSS_SELECTOR locator.
+
+============================================================
+EXERCISE 5 — FIND TEXT INPUTS WITH CSS SELECTOR
+============================================================
+
+Total text input elements: 12
+Input 1 | ID: tnb-google-search-input | Name:  | Placeholder: Search...
+Input 2 | ID: filter-tutorials-input | Name:  | Placeholder: Filter...
+Input 3 | ID: filter-references-input | Name:  | Placeholder: Filter...
+Input 4 | ID: filter-exercises-input | Name:  | Placeholder: Filter...
+Input 5 | ID: filter-certified-input | Name:  | Placeholder: Filter...
+Input 6 | ID: filter-services-input | Name:  | Placeholder: Filter...
+Input 7 | ID: fname | Name: fname | Placeholder: 
+Input 8 | ID: lname | Name: lname | Placeholder: 
+Input 9 | ID:  | Name: fname | Placeholder: 
+Input 10 | ID:  | Name: lname | Placeholder: 
+Input 11 | ID:  | Name: firstname | Placeholder: 
+Input 12 | ID:  | Name: lastname | Placeholder: 
+
+============================================================
+EXERCISE 6 — LOCATE A TABLE CELL WITH XPATH
+============================================================
+
+Text in the 2nd cell of the 3rd row: Francisco Chang
+
+============================================================
+END OF LAB 02 RESULTS
+============================================================

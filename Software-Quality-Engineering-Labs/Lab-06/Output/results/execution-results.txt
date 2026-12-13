@@ -1,0 +1,52 @@
+
+SOFTWARE QUALITY ENGINEERING
+LAB 06 — TAKING SCREENSHOTS
+
+========================================
+EXAMPLE 01 — BROWSER SCREENSHOT
+========================================
+
+Screenshot saved.
+Base64 characters: 91896
+PNG bytes: 68921
+
+========================================
+EXAMPLE 02 — ELEMENT SCREENSHOT
+========================================
+
+Element screenshot saved.
+
+========================================
+EXAMPLE 03 — SCREENSHOT ON TEST FAILURE
+========================================
+
+Page title test passed.
+
+========================================
+TASK 01 — THREE WEBSITE SCREENSHOTS
+========================================
+
+Screenshot saved: website_1.png
+Screenshot saved: website_2.png
+Screenshot saved: website_3.png
+
+========================================
+TASK 02 — HEADER SCREENSHOT
+========================================
+
+Header screenshot saved: header_screenshot.png
+
+========================================
+TASK 03 — TIMESTAMPED FAILURE SCREENSHOT
+========================================
+
+Test passed.
+.
+----------------------------------------------------------------------
+Ran 1 test in 7.110s
+
+OK
+
+========================================
+LAB 06 COMPLETED
+========================================

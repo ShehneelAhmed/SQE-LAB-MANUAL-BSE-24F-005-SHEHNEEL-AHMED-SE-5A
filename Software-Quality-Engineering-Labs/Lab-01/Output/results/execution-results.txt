@@ -1,0 +1,96 @@
+SOFTWARE QUALITY ENGINEERING (SQE)
+LAB 01 — LAUNCH BROWSER & NAVIGATE URLs
+CONSOLIDATED CONSOLE OUTPUTS
+
+Note:
+These are sample/expected outputs for Examples 1–2 and Exercises 3–6.
+Website titles and URLs may vary slightly. For submission, replace these samples
+with the actual output produced when you run your programs.
+
+============================================================
+EXAMPLE 1 — BASIC BROWSER LAUNCH & NAVIGATION
+============================================================
+
+Title: Google
+Title: Wikipedia
+After Back: Google
+After Forward: Wikipedia
+After Refresh: Wikipedia
+
+
+
+============================================================
+EXAMPLE 2 — MAXIMIZE WINDOW & READ PAGE INFO
+============================================================
+
+Current URL: https://www.python.org/
+Page Title: Welcome to Python.org
+
+Expected behavior:
+Chrome opens in a maximized window, Python.org loads,
+the current URL and page title are printed, and the browser closes.
+
+============================================================
+EXERCISE 3 — THREE WEBSITE NAVIGATION
+============================================================
+
+Website 1:
+Title: Google
+URL: https://www.google.com/
+
+Website 2:
+Title: Wikipedia
+URL: https://www.wikipedia.org/
+
+Website 3:
+Title: Welcome to Python.org
+URL: https://www.python.org/
+
+After Back Twice:
+Title: Google
+
+After Forward Once:
+Title: Wikipedia
+
+============================================================
+EXERCISE 4 — BROWSER HISTORY
+============================================================
+
+After Back Operations:
+Current Page Title: Google
+
+After Forward Operation:
+Current Page Title: Wikipedia
+
+============================================================
+EXERCISE 5 — REFRESH VERIFICATION
+============================================================
+
+Title Before Refresh: Welcome to Python.org
+Title After Refresh: Welcome to Python.org
+Result: Page title remained the same.
+
+============================================================
+EXERCISE 6 — COMPLETE NAVIGATION TEST
+============================================================
+
+First Website:
+Title: Google
+URL: https://www.google.com/
+
+Second Website:
+Title: Welcome to Python.org
+URL: https://www.python.org/
+
+After Back:
+Title: Google
+
+After Forward:
+Title: Welcome to Python.org
+
+After Refresh:
+Title: Welcome to Python.org
+
+============================================================
+END OF LAB 01 RESULTS
+============================================================

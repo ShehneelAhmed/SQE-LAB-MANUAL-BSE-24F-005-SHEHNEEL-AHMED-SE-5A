@@ -1,0 +1,52 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 04 — HANDLING ALERTS & POP-UPS
+CONSOLIDATED RESULTS
+
+==================================================
+EXAMPLE 1 — SIMPLE ALERT
+==================================================
+
+Alert Message: You clicked a button
+
+==================================================
+EXAMPLE 2 — CONFIRMATION AND PROMPT
+==================================================
+
+Confirmation Message: Do you confirm action?
+Prompt Message: Please enter your name
+
+==================================================
+EXERCISE 3 — HANDLE ALL ALERT TYPES
+==================================================
+
+Simple Alert: You clicked a button
+Confirmation Message: Do you confirm action?
+Prompt Message: Please enter your name
+
+==================================================
+EXERCISE 4 — VERIFY CONFIRMATION RESULT
+==================================================
+
+Confirmation Message: Do you confirm action?
+Page Result: You selected Cancel
+
+==================================================
+EXERCISE 5 — PROMPT WITH NAME
+==================================================
+
+Prompt Message: Please enter your name
+Response Text: You entered Shehneel
+Verification: Name found successfully.
+
+==================================================
+EXERCISE 6 — COMPARE ACCEPT AND DISMISS
+==================================================
+
+Confirmation Message: Do you confirm action?
+After Accept: You selected Ok
+Confirmation Message: Do you confirm action?
+After Dismiss: You selected Cancel
+
+==================================================
+END OF LAB 04 RESULTS
+==================================================

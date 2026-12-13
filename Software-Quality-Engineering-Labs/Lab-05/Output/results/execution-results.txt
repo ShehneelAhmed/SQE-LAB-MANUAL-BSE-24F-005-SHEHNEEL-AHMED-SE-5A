@@ -1,0 +1,47 @@
+SOFTWARE QUALITY ENGINEERING
+LAB 05 — WAITING MECHANISMS (BASIC)
+CONSOLIDATED RESULTS
+
+==================================================
+EXAMPLE 1 — IMPLICIT WAIT
+==================================================
+
+Button text: Will enable 5 seconds
+
+Expected Result:
+Chrome opened successfully.
+Implicit wait of 10 seconds was applied.
+Button was located successfully.
+Button text was printed.
+Browser closed successfully.
+
+==================================================
+EXAMPLE 2 — EXPLICIT WAIT
+==================================================
+
+Button clicked after it became clickable.
+Color change element visible: Color Change
+
+==================================================
+EXERCISE 1 — DYNAMICALLY ENABLED BUTTONS
+==================================================
+
+Enable After Button: Will enable 5 seconds
+Enable After Button clicked successfully.
+Color Change Element: Color Change
+Visible After Button: Visible After 5 Seconds
+All dynamic elements handled successfully.
+
+==================================================
+EXERCISE 2 — IMPLICIT VS EXPLICIT WAIT
+==================================================
+
+Implicit Wait Result: 
+Implicit Wait Time: 0.03 seconds
+
+Explicit Wait Result: Hello World!
+Explicit Wait Time: 5.5 seconds
+
+==================================================
+END OF LAB 05 RESULTS
+==================================================
