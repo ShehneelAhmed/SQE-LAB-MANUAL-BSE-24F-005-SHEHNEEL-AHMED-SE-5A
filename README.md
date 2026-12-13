@@ -5,8 +5,8 @@
 - **Course Name:** Software Quality Engineering
 - **Student Name:** Shehneel Ahmed
 - **Registration Number:** BSE-24F-005
-- **Semester:** [Your Semester]
-- **Section:** [Your Section]
+- **Semester:** 5th
+- **Section:** A
 - **Lab Instructor:** Hassan Raza
 
 ## About This Repository
@@ -19,8 +19,7 @@ This repository contains all lab tasks, source code, test cases, execution scree
 |---|---|---|
 | Lab 01 | Launch Browser &amp; Navigate URLs | completed |
 | Lab 02 | Locating Web Elements | completed |
-| Lab 03 | Interacting with
-Form Elements | completed |
+| Lab 03 | Interacting with Form Elements | completed |
 | Lab 04 | Handling Alerts & Pop-ups | completed |
 | Lab 05 | Waiting Mechanisms | completed |
 | Lab 06 | taking screenshot | completed |
